@@ -10,8 +10,8 @@ directories:
       url: https://api.github.com/repos/kubernetes/kubernetes/releases/458264136
     path: kubernetes/kubectl
   - githubRelease:
-      tag: v4.3.1
-      url: https://api.github.com/repos/helm/helm/releases/413315619
+      tag: v4.3.2
+      url: https://api.github.com/repos/helm/helm/releases/443828377
     path: helm/helm
   - githubRelease:
       tag: jq-1.6

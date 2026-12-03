@@ -1,7 +1,7 @@
 helm/helm:
   size: 66314400
-  object_id: a48955a2-f8b4-42f3-5104-7b15ba3ad2b8
-  sha: sha256:b66cb19f2b31f9d427632ea6c4b4a1ff89b74ecaeaee323cd166da41a7af53bd
+  object_id: f88a2773-4609-4537-5301-b54650e06c8a
+  sha: sha256:876242ea89b1fc07692e179d9abdc47028979fb64b20d85448e85193c8b04931
 jq/jq-linux64:
   size: 3953824
   object_id: d348fd24-9fb2-452c-7a42-c19eee2dcd79
